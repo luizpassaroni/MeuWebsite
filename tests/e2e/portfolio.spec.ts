@@ -37,6 +37,15 @@ test('keeps the Swift badge clear of the portrait caption and loads all course l
   }))).toBe(true);
 });
 
+test('identifies the Globoplay team in both languages', async ({ page }) => {
+  await page.goto('/');
+  const experience = page.locator('.experience-card');
+  await expect(experience.getByRole('heading', { name: 'Globo', exact: true })).toBeVisible();
+  await expect(experience.locator('.job-description')).toContainText('time do Globoplay, na Globo');
+  await page.getByRole('combobox', { name: 'Idioma' }).selectOption('en');
+  await expect(experience.locator('.job-description')).toContainText("Globo's Globoplay team");
+});
+
 test('keeps the project preview readable and its badges outside the phone', async ({ page }) => {
   await page.goto('/');
   const projectLinks = page.locator('#projects').getByRole('link');
