@@ -41,8 +41,12 @@ test('identifies the Globoplay team in both languages', async ({ page }) => {
   await page.goto('/');
   const experience = page.locator('.experience-card');
   await expect(experience.getByRole('heading', { name: 'Globo', exact: true })).toBeVisible();
+  await expect(experience.locator('.job-title')).toHaveText('Estagiário de Desenvolvimento para Plataformas Apple');
+  await expect(page.locator('.hero-work')).toContainText('Desenvolvendo para plataformas Apple na');
   await expect(experience.locator('.job-description')).toHaveText('Construindo experiências para o ecossistema Apple no time do Globoplay.');
   await page.getByRole('combobox', { name: 'Idioma' }).selectOption('en');
+  await expect(experience.locator('.job-title')).toHaveText('Apple Platforms Development Intern');
+  await expect(page.locator('.hero-work')).toContainText('Building for Apple platforms at');
   await expect(experience.locator('.job-description')).toHaveText('Building experiences for the Apple ecosystem as part of the Globoplay team.');
 });
 
