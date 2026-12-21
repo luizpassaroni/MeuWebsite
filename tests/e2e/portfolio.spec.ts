@@ -41,9 +41,9 @@ test('identifies the Globoplay team in both languages', async ({ page }) => {
   await page.goto('/');
   const experience = page.locator('.experience-card');
   await expect(experience.getByRole('heading', { name: 'Globo', exact: true })).toBeVisible();
-  await expect(experience.locator('.job-description')).toContainText('time do Globoplay, na Globo');
+  await expect(experience.locator('.job-description')).toHaveText('Construindo experiências para o ecossistema Apple no time do Globoplay.');
   await page.getByRole('combobox', { name: 'Idioma' }).selectOption('en');
-  await expect(experience.locator('.job-description')).toContainText("Globo's Globoplay team");
+  await expect(experience.locator('.job-description')).toHaveText('Building experiences for the Apple ecosystem as part of the Globoplay team.');
 });
 
 test('keeps the project preview readable and its badges outside the phone', async ({ page }) => {
