@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1400" viewBox="0 0 1800 1400" fill="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1800" y2="1400" gradientUnits="userSpaceOnUse"><stop stop-color="#dce9ff"/><stop offset=".48" stop-color="#f0e5f3"/><stop offset="1" stop-color="#f6dec8"/></linearGradient>
+    <linearGradient id="ribbon" x1="300" y1="200" x2="1300" y2="1200" gradientUnits="userSpaceOnUse"><stop stop-color="#789bfb"/><stop offset=".42" stop-color="#b9a2f4"/><stop offset=".73" stop-color="#ed9e91"/><stop offset="1" stop-color="#f1bd8a"/></linearGradient>
+    <linearGradient id="edge" x1="600" y1="0" x2="1200" y2="1400" gradientUnits="userSpaceOnUse"><stop stop-color="#f9f4ff"/><stop offset=".45" stop-color="#b5c4ff"/><stop offset="1" stop-color="#f9c9a8"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="55"/></filter>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1800v1400H0z"/>
+  <ellipse cx="1480" cy="870" rx="500" ry="650" fill="#ffa777" opacity=".32" filter="url(#blur)"/>
+  <path d="M-240 1450C140 1150 160 670 600 530S1280 370 1470-150" stroke="url(#ribbon)" stroke-width="450"/>
+  <path d="M-230 1470C150 1150 190 660 620 530S1300 380 1490-150" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+  <path d="M-460 1410C-10 1020 20 430 480 285S1090 130 1230-250" stroke="#fff" stroke-width="2" opacity=".35"/>
+</svg>

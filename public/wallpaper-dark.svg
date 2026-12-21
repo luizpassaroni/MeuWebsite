@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1400" viewBox="0 0 1800 1400" fill="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1800" y2="1400" gradientUnits="userSpaceOnUse"><stop stop-color="#181c29"/><stop offset=".5" stop-color="#1d1c2a"/><stop offset="1" stop-color="#29202a"/></linearGradient>
+    <linearGradient id="ribbon" x1="300" y1="200" x2="1300" y2="1200" gradientUnits="userSpaceOnUse"><stop stop-color="#263351"/><stop offset=".48" stop-color="#3d3356"/><stop offset=".8" stop-color="#513947"/><stop offset="1" stop-color="#584036"/></linearGradient>
+    <linearGradient id="edge" x1="600" y1="0" x2="1200" y2="1400" gradientUnits="userSpaceOnUse"><stop stop-color="#9ca7c9"/><stop offset=".5" stop-color="#787aa5"/><stop offset="1" stop-color="#b08e80"/></linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1800v1400H0z"/>
+  <path d="M-240 1450C140 1150 160 670 600 530S1280 370 1470-150" stroke="url(#ribbon)" stroke-width="450"/>
+  <path d="M-230 1470C150 1150 190 660 620 530S1300 380 1490-150" stroke="url(#edge)" stroke-width="2" opacity=".25"/>
+  <path d="M-460 1410C-10 1020 20 430 480 285S1090 130 1230-250" stroke="#9ca7c9" stroke-width="2" opacity=".08"/>
+</svg>
